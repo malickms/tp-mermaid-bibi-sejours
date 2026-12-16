@@ -1,6 +1,6 @@
 # Bibi Séjours — Documentation de réservation
 
-Auteur : Brice LABEJOF.
+
 
 **Objectif :** documenter, avec des diagrammes Mermaid versionnés, le fonctionnement de la réservation d'un site fictif de locations saisonnières en Martinique, afin qu'un développeur sache quand une réservation est confirmée et qu'un testeur sache quels cas vérifier.
 

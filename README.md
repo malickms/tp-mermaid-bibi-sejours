@@ -1,4 +1,4 @@
-# Bibi Séjours — Documentation de réservation
+# Bibi Séjours 
 
 
 

@@ -17,7 +17,7 @@ flowchart TD
     D -->|Non| E["Demande refusée<br/>(aucune réservation, aucun paiement)"]
     D -->|Oui| F["Réservation EN_ATTENTE créée<br/>dates bloquées provisoirement"]
     F --> G["Une demande de paiement<br/>(tentative unique)"]
-    G --> H{"Réponse du paiement ?"}
+    G --> H{"Le paiement est-il passer ?"}
     H -->|Acceptée| I["Réservation CONFIRMEE"]
     I --> J["Affichage de la confirmation"]
     H -->|Refusée| K["Réservation REFUSEE<br/>dates libérées"]
